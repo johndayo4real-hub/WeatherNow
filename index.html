@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="weather-app">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <i class="fa-solid fa-cloud-sun"></i>
+                <h1>Weather<span>Now</span></h1>
+            </div>
+
+            <p>Know your weather, plan your day.</p>
+        </header>
+
+        <!-- Search section -->
+        <section class="search-section">
+            <div class="search-box">
+                <i class="fa-solid fa-location-dot"></i>
+
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search for a city..."
+                    autocomplete="off"
+                >
+
+                <button id="searchBtn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Search
+                </button>
+            </div>
+        </section>
+
+        <!-- Error and loading messages -->
+        <p id="message"></p>
+
+        <!-- Current weather -->
+        <main class="weather-content">
+
+            <section class="current-weather">
+
+                <div class="weather-location">
+                    <h2 id="cityName">Please Enter City</h2>
+                    <p id="weatherDate">Today's weather</p>
+                    <p id="weatherTime"></p>
+                </div>
+
+                <div class="current-weather-info">
+
+                    <div class="weather-icon">
+                        <i class="fa-solid fa-cloud-sun" id="weatherIcon"></i>
+                    </div>
+
+                    <div class="temperature">
+                        <h3><span id="temperature">--</span><sup>°C</sup></h3>
+                        <p id="weatherCondition">Weather condition</p>
+                    </div>
+
+                </div>
+
+                <div class="weather-description">
+                    <p id="weatherDescription">
+                        Weather information will appear here.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- Weather details -->
+            <section class="weather-details">
+
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+
+                    <div>
+                        <p>Humidity</p>
+                        <h3><span id="humidity">--</span>%</h3>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fa-solid fa-wind"></i>
+                    </div>
+
+                    <div>
+                        <p>Wind Speed</p>
+                        <h3><span id="windSpeed">--</span> km/h</h3>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fa-solid fa-temperature-half"></i>
+                    </div>
+
+                    <div>
+                        <p>Feels Like</p>
+                        <h3><span id="feelsLike">--</span>°C</h3>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Forecast -->
+            <section class="forecast-section">
+
+                <div class="section-heading">
+                    <h2>7-Day Forecast</h2>
+                    <p>Coming days</p>
+                </div>
+
+                <div class="forecast-container" id="forecastContainer">
+
+                    
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>WeatherNow &copy; 2026</p>
+            <p>Weather information at a glance.</p>
+        </footer>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
