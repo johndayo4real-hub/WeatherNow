@@ -256,3 +256,23 @@ function searchWeather(){
     }
 };
 
+// Temperature Converter
+
+let celsiusInput = document.getElementById("celsiusInput");
+let convertBtn = document.getElementById("convertBtn");
+let conversionResult = document.getElementById("conversionResult");
+
+convertBtn.addEventListener("click", function(){
+
+    if(celsiusInput.value == ""){
+        conversionResult.textContent = "Please enter valid temperature";
+    }
+    else{
+        let celsius = Number(celsiusInput.value);
+
+        let fahrenheit = (celsius * 9 / 5) + 32;
+
+        conversionResult.textContent = fahrenheit + " °F";
+    }
+
+});
